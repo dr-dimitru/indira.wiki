@@ -44,7 +44,7 @@ Besides all CMS functionality we do not forget about Laravel. All you need to st
 We heard about other CMS and their famous 5 or 3 or even less steps of installation. We have only one! But we count steps in a bit different way, - we count everything from downloading to first login. By the way we have 4 steps. It's 1. Downloading Sources, 2. Uploading to your Hosting, 3. Set up admin's password and 4-th step is first login. That's it! Without connecting to DBs or filling additional fields.
 
 
-### What Indira brings to you?
+## What Indira brings to you?
 ##### LOTS OF USEFUL MODULES AND PLUGINS
 ##### DIFFERENT ROLES - DIFFERENT TASKS, FOR ALL OF THEM WE BRING THESE TOOLS
 
