@@ -11,7 +11,7 @@
 ## Content Management System
 Indira CMS - Most easily customizable functionality and design, and everyone just curious why the  lemon?
 
-### Based on Laravel 3
+* **Based on Laravel 3**
 * Fully Editable in Place (EiP), just click on  lemon
 * iOS (iPad & iPad mini) ready
 * Comes with free for all iOS-web-app
