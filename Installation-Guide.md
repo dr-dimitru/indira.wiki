@@ -1,5 +1,3 @@
-## Quick installation guide
-
 ###Requirements (Laravel)
 
  - Apache, nginx, or another compatible web server.
