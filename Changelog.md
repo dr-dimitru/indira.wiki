@@ -1,3 +1,6 @@
+**1.0.21**:
+* Minor fix in 'admin.newsletter.row' view
+
 **1.0.2**:
 * Newsletter Module (Sending mass mail to subscribed users or to anyone)
  - Sending via bcc
