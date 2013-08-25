@@ -1,3 +1,27 @@
+**1.0.2**:
+* Newsletter Module (Sending mass mail to subscribed users or to anyone)
+ - Sending via bcc
+ - Set any name and email to "Send From" field
+* `Utilites::send_email()` method new parms:
+ - `@param array $from array(email, name)` - default: `array()` if `$from` is not set `indira.email.no-reply` / `indira.name` config values will be used as email / name
+ - `@param bool $via_bcc` - default: false if `$via_bcc` set to `true` recipients will be set to `bcc` field instead of `to`
+* `Utilites::compose_error()` method new param:
+ - `* @param  string  $lang_line_pattern` - default: `forms.%s_word`
+* `Utilites::html_form_build()` new switch cases:
+ - **RENAMED** `pretty_multiselect` instead of `tags` brings functionality of multiselect to any fields
+* New method `Filedb::duplicate()`:
+ - Duplicate row by its `id`
+ - Example: `Newsletter::duplicate(2)`
+* Add to `Admin_Tools_Action_Controller` new method: `post_duplicate_row()`
+ - Duplicate row by id and table_name.
+ - Just pass via POST something like: `{ "id": "2", "table_name": "Newsletter"}`
+* UPD typehead selector for "tag" field in post & blog editor views
+ - `$('input[id^="tags"]input[id$="_fake_multiselect"]').typeahead({})`
+* UPD `app.js` in according to `pretty_multiselect` field type
+* Fix styling for . redactor_area and .redactor_editor classes
+* UPD **blog**, **post** & **pages** modules in according to `pretty_multiselect` field type
+
+
 **1.0.14**:
 * UPD Readme.md with links
 * Load all info from Lang table into Config array 'indira.language.{$lang_code}.params.{text | eitf | lang}'
