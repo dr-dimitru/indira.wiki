@@ -1,3 +1,6 @@
+**1.0.23**
+* Fixed: Issue #8
+
 **1.0.22**
 * Minor fixes in Newsletter module
 
