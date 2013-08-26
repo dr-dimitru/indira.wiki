@@ -1,3 +1,6 @@
+**1.0.22**
+* Minor fixes in Newsletter module
+
 **1.0.21**:
 * Minor fix in 'admin.newsletter.row' view
 
