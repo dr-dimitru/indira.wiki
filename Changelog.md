@@ -1,3 +1,16 @@
+**1.0.24**
+* Blog module is active by default
+* UPD default app settings
+* [Minor] Overall fixes for customised admin's views and disabled/enabled additional fields in modules
+* Fix "letterbox view" in iOS-web app on iPhone 5
+* Fix Blog, Posts, Sections & Pages saving in singe language apps
+* Fix saving Sections with disabled Parent field
+* Fix for wrong named migration files in SQL Migrations Module
+* Fix in uploading splash screen for iOS-web app
+* Default Templates: fix for Sections without Posts
+* Default Templates: [Minor] fix - set iOS-app name in according to application name
+* Default Mobile Template (iOS app): On load redirect user to previously viewed page in iOS app
+
 **1.0.23**
 * Fixed: [Issue #8](https://github.com/dr-dimitru/indira/issues/8)
 * Fix typo in in-code docs (application/libraries/utilites.php)
