@@ -1,3 +1,6 @@
+**1.0.25**
+* Auto scroll to top (CMS, Mobile and desktop templates) on navigation (anchor, button, etc.)
+
 **1.0.24**
 * Blog module is active by default
 * UPD default app settings
