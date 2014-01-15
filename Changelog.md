@@ -1,3 +1,9 @@
+**1.1.5**
+* **This is last release on L3** Next one will be based on L4
+* In these release we improve FileDB driver - and it become faster to 700% (7 times)
+* We add PHPUnit tests for FileDB Driver
+
+
 **1.1.0**
 * Add PHP >= 5.4 support (previous versions of Indira CMS and Laravel 3 fail on compiling blade views) aka fix for [Issue #9](https://github.com/dr-dimitru/indira/issues/9)
 * Several improvements & fixes on FileDB Driver
