@@ -156,8 +156,6 @@ QR-Code generator brings easy to use tool, to generate and use in your pages cod
 
 [Donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5MG529GH5NXLJ)
 
-[Flattr Indira CMS](http://flattr.com/thing/1812115/Indira-CMS)
-
 ## Want to hire us?
 ##### IF YOU LIKE INDIRA CMS SO MUCH WHAT YOU WANT TO BUILD YOUR NEXT PROJECT ON INDIRA & LARAVEL, BUT YOU ARE NOT A DEVELOPER - YOU MAY HIRE US.
 ##### AS WE ARE GUYS WHO DEVELOPED THIS - THERE IS NO BETTER CHOICE.
