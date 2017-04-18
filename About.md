@@ -4,9 +4,7 @@
 * [Indira CMS official website](http://indira-cms.com) 
 * [Download](https://github.com/dr-dimitru/indira/archive/master.zip)     
 * [Indira CMS on GitHub](https://github.com/dr-dimitru/indira)
-* [Request free subdomain](mailto:info@indira-cms.com?subject=Request free subdomain&body=Hello my name is [Your Name]. %0A%0A I would like to qequest domain for testing. %0A I want [name] as name of subdomain. %0A%0A I will use this domain for next [how long you whish to use domain months, weeks?]. %0A I need this domain for [What primary use for domain?] %0A%0A Additionaly I need: [What do you need? FTP-access, MySQL database, Big storage?]. %0A%0A%0A Thank you, [Your Credentials])
 * [Donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5MG529GH5NXLJ)
-* [Flattr Indira CMS](http://flattr.com/thing/1812115/Indira-CMS)
 
 ## Content Management System
 Indira CMS - Most easily customizable functionality and design, and everyone just curious why the  lemon?
@@ -23,7 +21,6 @@ Indira CMS - Most easily customizable functionality and design, and everyone jus
 
 ### Want to try?
 * [Try in now!](http://indira-cms.com/admin)     
-* [Request free subdomain](mailto:info@indira-cms.com?subject=Request free subdomain&body=Hello my name is [Your Name]. %0A%0A I would like to qequest domain for testing. %0A I want [name] as name of subdomain. %0A%0A I will use this domain for next [how long you whish to use domain months, weeks?]. %0A I need this domain for [What primary use for domain?] %0A%0A Additionaly I need: [What do you need? FTP-access, MySQL database, Big storage?]. %0A%0A%0A Thank you, [Your Credentials])
 
 > Do you heard about Big Apple? Here is big lemon just for you and your grown business.
 
@@ -177,5 +174,3 @@ QR-Code generator brings easy to use tool, to generate and use in your pages cod
 *You will receive all application's cources
 
 _*- We do not do design, for design solutions you may address to third party company, or to our partners_
- 
-[Send hire form](mailto:info@indira-cms.com?subject=I'm would like to hire you&body=Hello my name is [Your Name]. %0A%0A I would like to hire you. %0A My project is [name of your project]. %0A%0A [Description of your project] %0A%0A [Goals for your project] %0A%0A [Deadline of your project] %0A%0A [Other info about your project]. %0A%0A%0A Thank you, [Your Credentials])
